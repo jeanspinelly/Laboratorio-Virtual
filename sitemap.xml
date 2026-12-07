@@ -1,18 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jeanspinelly.github.io/Laboratorio-Virtual/</loc>
-  </url>
-  <url>
-    <loc>https://jeanspinelly.github.io/Laboratorio-Virtual/membranas.html</loc>
-  </url>
-  <url>
-    <loc>https://jeanspinelly.github.io/Laboratorio-Virtual/ondas_progressivas.html</loc>
-  </url>
-  <url>
-    <loc>https://jeanspinelly.github.io/Laboratorio-Virtual/ondas_estacionarias.html</loc>
-  </url>
-  <url>
-    <loc>https://jeanspinelly.github.io/Laboratorio-Virtual/superposicao_ondas.html</loc>
-  </url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/movimento_ondulatorio.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/termodinamica.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/eletromagnetismo.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/campo-eletrico.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/membranas.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/ondas_progressivas.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/superposicao_ondas.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/carnot.html</loc></url><url><loc>https://jeanspinelly.github.io/Laboratorio-Virtual/processos_termodinamicos.html</loc></url></urlset>
